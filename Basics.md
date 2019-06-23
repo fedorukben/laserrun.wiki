@@ -12,4 +12,6 @@ Upon death of the player, the playthrough's statistics will appear on the screen
 To exit the game, at this point, click OK. 
 Watch out for the memes as your death messages.
 
+Please report any issues under the Issues tab of GitHub.
+
 Good luck, and have fun.
