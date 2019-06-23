@@ -8,3 +8,5 @@ Ash cannot be collected by the player; it does nothing.
 Acid can be collected by the player, but it will lose the player 1/100 of the full heath bar, and will inflict poison for 1 second.
 Frost can be collected by the player to decrease temperature.
 Magma can be collected by the player to increase temperature.
+
+If you shoot any of these with a laser, not only will they yield the reward described above, but they will also give you an additional 10 points.
