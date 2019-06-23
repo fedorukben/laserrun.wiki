@@ -1,3 +1,6 @@
+Laser Run ver. 1.4.8
+
+
 Welcome to the Laser Run Wiki!
 
 The Wiki has replaced the README.txt file, so use this to learn the game.
