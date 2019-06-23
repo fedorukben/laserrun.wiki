@@ -1,4 +1,4 @@
-Laser Run ver. 1.4.8
+Laser Run ver. 1.5.0
 
 
 Welcome to the Laser Run Wiki!
@@ -7,6 +7,8 @@ The Wiki has replaced the README.txt file, so use this to learn the game.
 
 Changelog:
 
+1.5.0 -- Added two mobs: boar and shark. New maps: Frightening Fjord, Placid Plateau, and Chic Chaparral.
+1.4.9 -- Added sound for out of ammo. Redid GitHub Release/Changelog system.
 1.4.8 -- README.txt removed, and replaced by Wiki on GitHub. GitHub is now set up!
 1.4.7 -- Added boomerang collection for boomeranger. 
 1.4.6 -- Added sound effects! New sounds for using ranged and melee weapons, and rain. 
@@ -48,4 +50,4 @@ Ben Fedoruk -- Programmer
 Alex Harris -- Graphic and Sound
 
 
-Up Next: Mobs???
+Up Next: Map biomes/characteristics. 
