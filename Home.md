@@ -1,4 +1,4 @@
-Laser Run ver. 1.5.0
+Laser Run ver. 1.5.3
 
 
 Welcome to the Laser Run Wiki!
@@ -7,6 +7,9 @@ The Wiki has replaced the README.txt file, so use this to learn the game.
 
 Changelog:
 
+1.5.3 -- Added lions, Seafarer player class, and new Algid Alpine map.
+1.5.2 -- Added soundtrack/music for each map.
+1.5.1 -- 
 1.5.0 -- Added two mobs: boar and shark. New maps: Frightening Fjord, Placid Plateau, and Chic Chaparral.
 1.4.9 -- Added sound for out of ammo. Redid GitHub Release/Changelog system.
 1.4.8 -- README.txt removed, and replaced by Wiki on GitHub. GitHub is now set up!
