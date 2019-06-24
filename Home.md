@@ -1,4 +1,4 @@
-Laser Run ver. 1.5.3
+Laser Run ver. 1.5.4
 
 
 Welcome to the Laser Run Wiki!
@@ -7,6 +7,7 @@ The Wiki has replaced the README.txt file, so use this to learn the game.
 
 Changelog:
 
+1.5.4 -- Added settings panel. Added FPS limiter (in settings), and mute setting. Fixed bugs.
 1.5.3 -- Added lion mob, Seafarer player class, and new Algid Alpine map.
 1.5.2 -- Added soundtrack/music for each map.
 1.5.1 -- Added sound effects for pirate, wizard, wizard tower, enemy camp, and dragon. Added map Breezy Beach.
