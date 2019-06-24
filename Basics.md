@@ -4,6 +4,8 @@ The player (in white) can be controlled by using the W, A, S, and D, keys to mov
 
 The goal of the game is to kill the most enemies and last the longest.
 
+Settings can be changed at game launch.
+
 The frames per second, number of kills, and game time can be seen in the console of the game.
 
 FPS can also be seen at the top of the screen.
